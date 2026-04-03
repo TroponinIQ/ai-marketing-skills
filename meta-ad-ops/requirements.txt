@@ -1,0 +1,5 @@
+# Meta Marketing API
+facebook-business>=19.0.0    # Meta Marketing API SDK
+
+# TAGE Image Library (shared dependency)
+Pillow>=10.0.0               # Image processing for creative assembly

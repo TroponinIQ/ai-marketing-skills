@@ -1,0 +1,5 @@
+# Google Ads API
+google-ads>=24.0.0           # Google Ads API client library
+
+# TAGE Image Library (shared dependency)
+Pillow>=10.0.0               # Image processing for creative assembly

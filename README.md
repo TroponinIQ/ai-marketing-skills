@@ -21,6 +21,9 @@ These aren't prompts. They're complete workflows — scripts, scoring algorithms
 | [**Podcast Ops**](./podcast-ops/) | One episode → 20+ content pieces across every platform | Podcast-to-Everything Pipeline, Content Calendar |
 | [**Team Ops**](./team-ops/) | Ruthless performance audits and meeting intelligence | Elon Algorithm, Meeting-to-Action Extractor |
 | [**Sales Playbook**](./sales-playbook/) | Value-based pricing framework that turns $10K deals into $100K deals | Pre-Call Briefing, Tiered Packager, Call Analyzer, Pattern Library |
+| [**TAGE Image Library**](./tage-image-library/) | Central image asset catalog for ad creatives with Google Drive sync | Image Catalog, Platform Validation, Tag & Search |
+| [**Meta Ad Ops**](./meta-ad-ops/) | Meta (Facebook/Instagram) campaign and creative management | Campaign Builder, Creative Assembly, Bulk Export |
+| [**Google Ad Ops**](./google-ad-ops/) | Google Search, Display, and Performance Max campaign management | Campaign Builder, RSA Variants, Bulk Export |
 
 ---
 
@@ -134,12 +137,21 @@ ai-marketing-skills/
 │   ├── SKILL.md
 │   ├── team_performance_audit.py
 │   └── meeting_action_extractor.py
-└── sales-playbook/        ← Value-based pricing framework
+├── sales-playbook/        ← Value-based pricing framework
+│   ├── SKILL.md
+│   ├── value_pricing_briefing.py
+│   ├── value_pricing_packager.py
+│   ├── call_analyzer.py
+│   └── pricing_pattern_library.py
+├── tage-image-library/    ← Image asset catalog for ad creatives
+│   ├── SKILL.md
+│   └── tage_image_catalog.py
+├── meta-ad-ops/           ← Meta (Facebook/Instagram) ad management
+│   ├── SKILL.md
+│   └── meta_ad_manager.py
+└── google-ad-ops/         ← Google Ads campaign management
     ├── SKILL.md
-    ├── value_pricing_briefing.py
-    ├── value_pricing_packager.py
-    ├── call_analyzer.py
-    └── pricing_pattern_library.py
+    └── google_ad_manager.py
 ```
 
 ---

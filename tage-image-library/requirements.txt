@@ -1,0 +1,7 @@
+# Image processing
+Pillow>=10.0.0              # Image metadata extraction and validation
+
+# Google Drive integration
+google-api-python-client>=2.100.0   # Google Drive API
+google-auth>=2.23.0                 # Google authentication
+google-auth-oauthlib>=1.1.0         # OAuth2 flow for Drive access
